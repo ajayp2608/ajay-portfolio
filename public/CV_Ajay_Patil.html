@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajay Patil - Technical Architect Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+            padding: 20px;
+        }
+        
+        .resume-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #6366f1;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .name {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #6366f1;
+            margin-bottom: 10px;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+        }
+        
+        .section-title {
+            font-size: 1.4em;
+            color: #6366f1;
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        
+        .job {
+            margin-bottom: 25px;
+        }
+        
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 10px;
+        }
+        
+        .job-title {
+            font-weight: bold;
+            font-size: 1.1em;
+            color: #333;
+        }
+        
+        .company {
+            color: #6366f1;
+            font-weight: 600;
+        }
+        
+        .duration {
+            color: #666;
+            font-style: italic;
+        }
+        
+        .job-description ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+        
+        .job-description li {
+            margin-bottom: 5px;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        
+        .skill-category {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #6366f1;
+        }
+        
+        .skill-category h4 {
+            color: #6366f1;
+            margin-bottom: 10px;
+        }
+        
+        .skill-list {
+            list-style: none;
+        }
+        
+        .skill-list li {
+            padding: 3px 0;
+            color: #555;
+        }
+        
+        .education-item, .cert-item {
+            margin-bottom: 15px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+        
+        .degree {
+            font-weight: bold;
+            color: #333;
+        }
+        
+        .institution {
+            color: #6366f1;
+            font-weight: 600;
+        }
+        
+        .project {
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #6366f1;
+        }
+        
+        .project-title {
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 5px;
+        }
+        
+        .project-meta {
+            color: #666;
+            font-size: 0.9em;
+            margin-bottom: 10px;
+        }
+        
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .resume-container {
+                box-shadow: none;
+                padding: 20px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .job-header {
+                flex-direction: column;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <div class="header">
+            <h1 class="name">Ajay Patil</h1>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <strong>Email:</strong> ajay.p@live.in
+                </div>
+                <div class="contact-item">
+                    <strong>Mobile:</strong> +91 9823852777
+                </div>
+                <div class="contact-item">
+                    <strong>LinkedIn:</strong> linkedin.com/in/ajay-patil-26ab7922
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Professional Experience</h2>
+            
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">Technical Architect</div>
+                        <div class="company">Amdocs, Pune</div>
+                    </div>
+                    <div class="duration">Jan 2023 - Present</div>
+                </div>
+                <div class="job-description">
+                    <strong>Cloud Solution Design & Architecture</strong>
+                    <ul>
+                        <li>Designed and deployed scalable, highly available, and fault-tolerant applications across Azure and AWS</li>
+                        <li>Led Proof of Concept (POC) development and collaborated with architecture teams to translate business requirements into cloud solutions</li>
+                        <li>Architected Multi-Cloud and Hybrid-Cloud strategies to enhance resilience, reduce vendor lock-in, optimize cost</li>
+                        <li>Designed and optimized microservices and serverless architectures for cost efficiency and performance</li>
+                    </ul>
+                    <strong>Azure & AWS Cloud Infrastructure Design</strong>
+                    <ul>
+                        <li>Designed multi-tier architectures using Azure VMs, AWS EC2, Auto Scaling, and Load Balancers for mission-critical applications</li>
+                        <li>Architected hybrid connectivity solutions using Azure ExpressRoute, VPN Gateway, and AWS Direct Connect</li>
+                        <li>Designed secure cloud environments using Azure Policy, AWS IAM, RBAC, and security best practices</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">Cloud Specialist</div>
+                        <div class="company">Amdocs, Pune</div>
+                    </div>
+                    <div class="duration">Jan 2018 - Dec 2022</div>
+                </div>
+                <div class="job-description">
+                    <strong>Azure Cloud Expertise</strong>
+                    <ul>
+                        <li>Deployed and managed Azure VMs, AKS, and Azure Container Registry for enterprise applications</li>
+                        <li>Implemented Azure App Services, Logic Apps, and Function Apps for PaaS-based solutions</li>
+                        <li>Configured Azure Storage and Data Lake Storage (ADLS Gen2) for large-scale data storage</li>
+                        <li>Managed Azure SQL Database, Cosmos DB, and PostgreSQL for cloud-native applications</li>
+                    </ul>
+                    <strong>AWS Cloud Expertise</strong>
+                    <ul>
+                        <li>Provisioned and maintained AWS EC2 instances, ELB, and Auto Scaling Groups</li>
+                        <li>Deployed and secured Amazon RDS, DynamoDB, Elasticache, and S3 storage solutions</li>
+                        <li>Configured AWS Lambda, Step Functions, and API Gateway for serverless applications</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">IT Analyst</div>
+                        <div class="company">TCS, Pune</div>
+                    </div>
+                    <div class="duration">Mar 2014 - Jun 2016</div>
+                </div>
+                <div class="job-description">
+                    <ul>
+                        <li>Managed, installed, and supported Cisco UCS technology, encompassing server hardware and networked systems</li>
+                        <li>Demonstrated expertise in providing robust LAN/WAN connectivity and cloud infrastructure solutions</li>
+                        <li>Proficient in VMware ESXi and vSphere, managing virtual machines, clusters, and storage</li>
+                        <li>Deployed and configured Windows 2008 and 2012R2 servers according to client requirements</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">System Engineer</div>
+                        <div class="company">Syntel, Pune</div>
+                    </div>
+                    <div class="duration">May 2011 - Mar 2014</div>
+                </div>
+                <div class="job-description">
+                    <ul>
+                        <li>Installed and managed ESXi servers on HP, DELL, and Cisco hardware, including vCenter Server</li>
+                        <li>Configured DRS & HA Clusters, vMotion, Storage vMotion, NIC teaming, Alerts, and Alarms</li>
+                        <li>Migrated ESXi hosts and VMs across datacenters</li>
+                        <li>Handled capacity planning for new clusters, ESXi, and storage issues</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Technical Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h4>Cloud Platforms</h4>
+                    <ul class="skill-list">
+                        <li><strong>Azure:</strong> Expert - VMs, AKS, App Services, Storage, Key Vault, AAD</li>
+                        <li><strong>AWS:</strong> Expert - EC2, EKS, RDS, S3, VPC, IAM, Route 53</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>Containerization & Orchestration</h4>
+                    <ul class="skill-list">
+                        <li>Advanced - Docker, Kubernetes (AKS, EKS), Helm</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>CI/CD & Infrastructure as Code</h4>
+                    <ul class="skill-list">
+                        <li>Proficient - Azure DevOps, Terraform</li>
+                        <li>Familiar - Jenkins</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>Monitoring & Logging</h4>
+                    <ul class="skill-list">
+                        <li>Proficient - Azure Monitor, AWS CloudWatch</li>
+                        <li>Familiar - ELK Stack, Prometheus, Grafana</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>Security & Compliance</h4>
+                    <ul class="skill-list">
+                        <li>Azure RBAC, AWS IAM, MFA, Conditional Access</li>
+                        <li>NSGs, Security Groups, WAF, Azure Firewall</li>
+                        <li>Azure Policy, AWS SCP, Defender for Cloud</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>Programming & Scripting</h4>
+                    <ul class="skill-list">
+                        <li>Familiar - Python</li>
+                        <li>Proficient - PowerShell, Git</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Key Projects</h2>
+            
+            <div class="project">
+                <div class="project-title">MS360 - Multi-Cloud Architecture</div>
+                <div class="project-meta">Client: Amdocs Technology | Duration: 12 months | Role: Cloud Architect</div>
+                <div class="project-description">
+                    <strong>Technologies:</strong> Azure, AWS, Terraform, AKS, EKS, ACR, ECR, Azure Policy, Azure RBAC, AWS SCP, IAM
+                    <ul>
+                        <li>Designed Azure VNets & AWS VPCs for secure, scalable cloud networking</li>
+                        <li>Developed solution to deploy Private AKS & ACR for microservices-based applications</li>
+                        <li>Implemented Azure Policy & RBAC for governance and security</li>
+                        <li>Developed Custom DNS Solution in Azure for Centralized Management</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="project">
+                <div class="project-title">IPLab - Hub & Spoke Architecture</div>
+                <div class="project-meta">Client: Amdocs Technology | Duration: 6 months | Role: Cloud Architect</div>
+                <div class="project-description">
+                    <strong>Technologies:</strong> Azure, Azure Resolver, AKS, ACR, Azure Private Endpoint
+                    <ul>
+                        <li>Designed Hub and Spoke topology using VWAN connected to existing on-premises network</li>
+                        <li>Used Azure Resolver to solve DNS Resolution challenges</li>
+                        <li>Developed automation solution for Role Assignment on different Azure Resources</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Certifications</h2>
+            <div class="cert-item">
+                <div class="degree">AWS Certified SysOps Administrator – Associate</div>
+            </div>
+            <div class="cert-item">
+                <div class="degree">Certified Kubernetes Administrator (CKA)</div>
+            </div>
+            <div class="cert-item">
+                <div class="degree">AWS Certified Solutions Architect – Associate</div>
+            </div>
+            <div class="cert-item">
+                <div class="degree">Microsoft Certified: Azure Administrator Associate</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Education</h2>
+            <div class="education-item">
+                <div class="degree">Bachelor of Engineering in E&C</div>
+                <div class="institution">University of Kavayitri Bahinabai Chaudhari NMU, Jalgaon</div>
+                <div class="duration">June 2005 - May 2010</div>
+            </div>
+            <div class="education-item">
+                <div class="degree">Higher Secondary School</div>
+                <div class="institution">New English School Junior College, Jamner</div>
+                <div class="duration">June 2002 - Feb 2005</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

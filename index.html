@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajay Patil - Technical Architect | Cloud Solutions Expert</title>
+    <meta name="description" content="Technical Architect with 14+ years of IT infrastructure experience. Specializing in Azure, AWS, Kubernetes, Terraform, and enterprise cloud solutions at Amdocs.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="public/favicon.svg">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">Ajay<span class="accent">.</span></a>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#experience" class="nav-link">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#certifications" class="nav-link">Certifications</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#resume" class="nav-link">Resume</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2"/>
+                    <line x1="12" y1="1" x2="12" y2="3" stroke="currentColor" stroke-width="2"/>
+                    <line x1="12" y1="21" x2="12" y2="23" stroke="currentColor" stroke-width="2"/>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" stroke="currentColor" stroke-width="2"/>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" stroke="currentColor" stroke-width="2"/>
+                    <line x1="1" y1="12" x2="3" y2="12" stroke="currentColor" stroke-width="2"/>
+                    <line x1="21" y1="12" x2="23" y2="12" stroke="currentColor" stroke-width="2"/>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" stroke="currentColor" stroke-width="2"/>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" stroke="currentColor" stroke-width="2"/>
+                </svg>
+                <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="display: none;">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke="currentColor" stroke-width="2"/>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <i class="fas fa-circle" style="color: #10b981; font-size: 0.5rem;"></i>
+                        Available for new opportunities
+                    </div>
+                    <div class="greeting">
+                        <span class="wave">👋</span>
+                        <span>Hello, I'm</span>
+                    </div>
+                    <h1>Ajay <span class="accent">Patil</span></h1>
+                    <div class="hero-subtitle">
+                        Technical <span class="typing-text">Architect</span> with 14+ years of IT infrastructure experience, 
+                        currently at Amdocs. Expert in Azure & AWS cloud solutions, Kubernetes orchestration, and enterprise 
+                        architecture with proven track record in designing scalable, highly available cloud infrastructures.
+                    </div>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">
+                            <i class="fas fa-envelope"></i>
+                            Get In Touch
+                        </a>
+                        <a href="public/CV_Ajay_Patil.html" target="_blank" class="btn btn-secondary">
+                            <i class="fas fa-eye"></i>
+                            View Resume
+                        </a>
+                        <a href="public/CV_Ajay_Patil.pdf" download="Ajay_Patil_Technical_Architect_Resume.pdf" class="btn btn-secondary" onclick="showNotification('Resume PDF download started', 'success')">
+                            <i class="fas fa-download"></i>
+                            Download PDF
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-container">
+                        <img src="public/ajay-photo.jpg" alt="Ajay Patil" class="profile-img">
+                        <div class="image-bg"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">
+                    Passionate about designing scalable cloud architectures and leading enterprise digital transformations
+                </p>
+            </div>
+            <div class="about-content">
+                <div class="about-text-full">
+                    <div class="card">
+                        <h3>Professional Journey</h3>
+                        <p>
+                            With over 14 years of experience in IT infrastructure and cloud technologies, I currently serve 
+                            as a Technical Architect at Amdocs. My expertise spans designing and deploying scalable, highly 
+                            available, and fault-tolerant applications across Azure and AWS cloud platforms.
+                        </p>
+                        <p>
+                            I specialize in cloud solution design & architecture, leading Proof of Concept (POC) development, 
+                            and collaborating with architecture teams to translate business requirements into robust cloud solutions. 
+                            My experience includes architecting Multi-Cloud and Hybrid-Cloud strategies to enhance resilience and optimize costs.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">14+</div>
+                                <div class="stat-label">Years Experience</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">100+</div>
+                                <div class="stat-label">Cloud Projects</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">4</div>
+                                <div class="stat-label">AWS/Azure Certifications</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">50+</div>
+                                <div class="stat-label">Enterprise Migrations</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Professional Experience</h2>
+                <p class="section-subtitle">
+                    14+ years of IT infrastructure experience with expertise in cloud architecture and enterprise solutions
+                </p>
+            </div>
+            <div class="experience-timeline">
+                <div class="experience-item card">
+                    <div class="experience-date">2023 - Present</div>
+                    <div class="experience-content">
+                        <h3>Technical Architect</h3>
+                        <h4>Amdocs, Pune</h4>
+                        <p>
+                            Leading cloud solution design & architecture initiatives. Designed and deployed scalable, highly available, 
+                            and fault-tolerant applications across Azure and AWS. Led POC development and collaborated with architecture 
+                            teams to translate business requirements into robust cloud solutions. Architected Multi-Cloud and Hybrid-Cloud 
+                            strategies to enhance resilience, reduce vendor lock-in, and optimize costs.
+                        </p>
+                        <div class="experience-skills">
+                            <span class="skill-tag">Azure</span>
+                            <span class="skill-tag">AWS</span>
+                            <span class="skill-tag">Terraform</span>
+                            <span class="skill-tag">AKS</span>
+                            <span class="skill-tag">EKS</span>
+                            <span class="skill-tag">Architecture Design</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="experience-item card">
+                    <div class="experience-date">2018 - 2022</div>
+                    <div class="experience-content">
+                        <h3>Cloud Specialist</h3>
+                        <h4>Amdocs, Pune</h4>
+                        <p>
+                            Deployed and managed Azure Kubernetes Service (AKS) and Amazon EKS for containerized workloads. 
+                            Implemented Azure App Services, Logic Apps, and Function Apps for PaaS-based solutions. 
+                            Configured Azure Storage and Data Lake Storage (ADLS Gen2) for large-scale data storage. 
+                            Managed Azure SQL Database, Cosmos DB, and PostgreSQL for cloud-native applications.
+                        </p>
+                        <div class="experience-skills">
+                            <span class="skill-tag">Azure AKS</span>
+                            <span class="skill-tag">AWS EKS</span>
+                            <span class="skill-tag">Azure SQL</span>
+                            <span class="skill-tag">Cosmos DB</span>
+                            <span class="skill-tag">Azure Monitor</span>
+                            <span class="skill-tag">CloudWatch</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="experience-item card">
+                    <div class="experience-date">2014 - 2016</div>
+                    <div class="experience-content">
+                        <h3>IT Analyst</h3>
+                        <h4>TCS, Pune</h4>
+                        <p>
+                            Managed, installed, and supported Cisco UCS technology, encompassing server hardware, software, 
+                            peripherals, and networked systems. Demonstrated expertise in providing robust LAN/WAN connectivity 
+                            and innovative cloud infrastructure solutions. Proficient in VMware ESXi and vSphere, with comprehensive 
+                            experience in installing, configuring, and managing virtual machines, clusters, and storage.
+                        </p>
+                        <div class="experience-skills">
+                            <span class="skill-tag">Cisco UCS</span>
+                            <span class="skill-tag">VMware ESXi</span>
+                            <span class="skill-tag">vSphere</span>
+                            <span class="skill-tag">Windows Server</span>
+                            <span class="skill-tag">Active Directory</span>
+                            <span class="skill-tag">WSUS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="experience-item card">
+                    <div class="experience-date">2011 - 2014</div>
+                    <div class="experience-content">
+                        <h3>System Engineer</h3>
+                        <h4>Syntel, Pune</h4>
+                        <p>
+                            Installed and managed ESXi servers on HP, DELL, and Cisco hardware, including vCenter Server and its components. 
+                            Configured DRS & HA Clusters, vMotion, Storage vMotion, NIC teaming, Alerts, and Alarms. 
+                            Migrated ESXi hosts and VMs across datacenters. Handled capacity planning for new clusters, ESXi, and storage issues.
+                        </p>
+                        <div class="experience-skills">
+                            <span class="skill-tag">VMware vSphere</span>
+                            <span class="skill-tag">vCenter</span>
+                            <span class="skill-tag">vMotion</span>
+                            <span class="skill-tag">HA Clusters</span>
+                            <span class="skill-tag">Storage vMotion</span>
+                            <span class="skill-tag">Fault Tolerance</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section bg-secondary">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Technical Skills & Expertise</h2>
+                <p class="section-subtitle">
+                    Comprehensive expertise across cloud platforms, containerization, and enterprise technologies
+                </p>
+            </div>
+            <div class="skills-container">
+                <div class="skills-category">
+                    <h3 class="skills-category-title">
+                        <i class="fas fa-cloud"></i>
+                        Cloud Platforms & Infrastructure
+                    </h3>
+                    <div class="skills-grid" id="cloud-skills">
+                        <!-- Skills will be populated by JavaScript -->
+                    </div>
+                </div>
+                <div class="skills-category">
+                    <h3 class="skills-category-title">
+                        <i class="fas fa-code"></i>
+                        DevOps & Development Tools
+                    </h3>
+                    <div class="skills-grid" id="dev-skills">
+                        <!-- Skills will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Certifications</h2>
+                <p class="section-subtitle">
+                    Industry-recognized certifications validating cloud and infrastructure expertise
+                </p>
+            </div>
+            <div class="certifications-grid">
+                <div class="certification-card">
+                    <div class="cert-icon">
+                        <i class="fab fa-aws" style="font-size: 3rem; color: #FF9900;"></i>
+                    </div>
+                    <div class="cert-content">
+                        <h3>AWS Certified SysOps Administrator</h3>
+                        <p class="cert-level">Associate Level</p>
+                        <p class="cert-description">Validates technical expertise in deployment, management, and operations on AWS</p>
+                    </div>
+                </div>
+                <div class="certification-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-dharmachakra" style="font-size: 3rem; color: #326CE5;"></i>
+                    </div>
+                    <div class="cert-content">
+                        <h3>Certified Kubernetes Administrator</h3>
+                        <p class="cert-level">Professional Level</p>
+                        <p class="cert-description">Demonstrates skills in Kubernetes cluster administration and management</p>
+                    </div>
+                </div>
+                <div class="certification-card">
+                    <div class="cert-icon">
+                        <i class="fab fa-aws" style="font-size: 3rem; color: #FF9900;"></i>
+                    </div>
+                    <div class="cert-content">
+                        <h3>AWS Certified Solutions Architect</h3>
+                        <p class="cert-level">Associate Level</p>
+                        <p class="cert-description">Validates ability to design distributed systems on AWS</p>
+                    </div>
+                </div>
+                <div class="certification-card">
+                    <div class="cert-icon">
+                        <i class="fab fa-microsoft" style="font-size: 3rem; color: #0078D4;"></i>
+                    </div>
+                    <div class="cert-content">
+                        <h3>Microsoft Certified: Azure Administrator</h3>
+                        <p class="cert-level">Associate Level</p>
+                        <p class="cert-description">Demonstrates skills in implementing, managing, and monitoring Azure environments</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section bg-secondary">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Key Projects</h2>
+                <p class="section-subtitle">
+                    Showcase of enterprise cloud architecture and infrastructure projects
+                </p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>MS360 - Multi-Cloud Architecture</h3>
+                        <div class="project-duration">12 months</div>
+                    </div>
+                    <div class="project-description">
+                        <p>Designed and implemented comprehensive multi-cloud solution spanning Azure and AWS with focus on security, scalability, and governance.</p>
+                        <ul>
+                            <li>Designed Azure VNets & AWS VPCs for secure, scalable cloud networking</li>
+                            <li>Implemented Private AKS & EKS clusters with ACR & ECR for microservices</li>
+                            <li>Developed custom DNS solutions for centralized management</li>
+                            <li>Implemented governance using Azure Policy, RBAC, AWS SCP & IAM</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">Azure</span>
+                        <span class="tech-tag">AWS</span>
+                        <span class="tech-tag">Terraform</span>
+                        <span class="tech-tag">AKS</span>
+                        <span class="tech-tag">EKS</span>
+                        <span class="tech-tag">DNS</span>
+                    </div>
+                    <div class="project-client">
+                        <strong>Client:</strong> Amdocs Technology
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>IPLab - Hub & Spoke Architecture</h3>
+                        <div class="project-duration">6 months</div>
+                    </div>
+                    <div class="project-description">
+                        <p>Architected enterprise-grade Hub and Spoke topology with advanced networking and security features.</p>
+                        <ul>
+                            <li>Designed Hub and Spoke topology using Azure VWAN</li>
+                            <li>Connected to existing isolated on-premises network</li>
+                            <li>Implemented Azure Resolver for DNS resolution challenges</li>
+                            <li>Developed automation for role assignments across Azure resources</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">Azure</span>
+                        <span class="tech-tag">VWAN</span>
+                        <span class="tech-tag">Azure Resolver</span>
+                        <span class="tech-tag">AKS</span>
+                        <span class="tech-tag">Private Endpoints</span>
+                    </div>
+                    <div class="project-client">
+                        <strong>Client:</strong> Amdocs Technology
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Resume</h2>
+                <p class="section-subtitle">
+                    Download or view my complete professional resume
+                </p>
+            </div>
+            <div class="resume-container">
+                <div class="resume-preview">
+                    <div class="resume-thumbnail">
+                        <i class="fas fa-file-pdf"></i>
+                        <div class="resume-info">
+                            <h3>Ajay Patil - Technical Architect</h3>
+                            <p>Complete professional resume with detailed experience, skills, and achievements</p>
+                            <div class="resume-meta">
+                                <span><i class="fas fa-calendar"></i> Updated: January 2025</span>
+                                <span><i class="fas fa-file-alt"></i> 3 pages</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="resume-actions">
+                        <a href="public/CV_Ajay_Patil.html" target="_blank" class="btn btn-primary">
+                            <i class="fas fa-eye"></i>
+                            View Online
+                        </a>
+                        <a href="public/CV_Ajay_Patil.pdf" download="Ajay_Patil_Technical_Architect_Resume.pdf" class="btn btn-secondary" onclick="showNotification('Resume PDF download started', 'success')">
+                            <i class="fas fa-download"></i>
+                            Download PDF
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">
+                    Let's discuss cloud architecture opportunities and collaborations
+                </p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>ajay.p@live.in</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <p>+91 9823852777</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>LinkedIn</h3>
+                            <p>linkedin.com/in/ajay-patil-26ab7922</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Location</h3>
+                            <p>Pune, Maharashtra, India</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2025 Ajay Patil. All rights reserved.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="mailto:ajay.p@live.in" class="social-link" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/ajay-patil-26ab7922" target="_blank" class="social-link" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="tel:+919823852777" class="social-link" aria-label="Phone">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notification -->
+    <div id="notification" class="notification">
+        <div class="notification-content">
+            <span class="notification-message"></span>
+            <button class="notification-close">&times;</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
